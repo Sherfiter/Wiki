@@ -31,11 +31,6 @@ function Header() {
                   </a>
                 </li>
                 <li>
-                  <a className="hover:text-sky-600" href="/notes/">
-                    讲义
-                  </a>
-                </li>
-                <li>
                   <a className="hover:text-sky-600" href="/links/">
                     友链
                   </a>
