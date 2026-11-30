@@ -22,11 +22,8 @@ title: Siyuan Qiao
 
 你好，我是 **思源**。
 
-郑州西亚斯数字技术产业学院
 
-软件工程CY1班
-
-我也不知道我究竟应该怎么活着 
+我也不知道命运会将我推向何处
 
 一直在探索这个世界到底是什么样的 
 
@@ -45,16 +42,5 @@ title: Siyuan Qiao
   - [jyy老师的个人网页](https://jyywiki.cn/)
 - 还有tsoding（youtube大神）
   - [b站搬运的tsoding](https://space.bilibili.com/34842921/lists/4976283?type=season)
-## GitHub 项目
-
-<Projects
-  projects={[
-    { name: 'sowon-personal-windows-verison', url: 'https://github.com/Sherfiter/sowon-personal-windows-verison', lang: 'C', desc: ' Tosding和一些贡献者的sowon的windows版本' },
-    { name: 'WinFontBeauty', url: 'https://github.com/Sherfiter/WinFontBeauty', lang: 'C#', desc: 'win11 字体修改工具（无法修改设置等字体）' },
-    { name: 'emacs', url: 'https://github.com/Sherfiter/emacs', lang: 'Emacs Lisp', desc: 'personal config of emacs' },
-    { name: 'todo', url: 'https://github.com/Sherfiter/todo', lang: 'C', desc: 'emacs练手用的' },
-    { name: 'Wiki', url: 'https://github.com/Sherfiter/Wiki', lang: 'CSS', desc: '个人的介绍网页 觉得网页应该低成本 高信息密度 copy from jyy' },
-  ]}
-/>
 
 </Profile>

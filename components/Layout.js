@@ -26,13 +26,8 @@ function Header() {
                   </a>
                 </li>
                 <li>
-                  <a className="hover:text-sky-600" href="/course/">
-                    《AI slop<span className="emoji">😄</span>》
-                  </a>
-                </li>
-                <li>
-                  <a className="hover:text-sky-600" href="/links/">
-                    友链
+                  <a className="hover:text-sky-600" href="/project/">
+                    项目
                   </a>
                 </li>
               </ul>
