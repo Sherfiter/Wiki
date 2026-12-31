@@ -29,7 +29,7 @@ title: Siyuan Qiao
 
 [去经历](/interesting/2026/学习经历)
 
-对Linux kernel 感兴趣 
+对所有不平常的东西感兴趣 
 
 任尔东西南北风 天塌不下来
 
